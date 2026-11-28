@@ -14,6 +14,12 @@ I build LLM applications that sit on top of real data: agents that query databas
 ## 🚀 Featured Projects
 
 ### [Text-to-SQL Analytics Agent](https://github.com/AshisSardar/text-to-sql-agent)
+
+---
+
+## 📫 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashis--sardar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashis-sardar/)
 A LangGraph agent that turns plain-English business questions into **safe, read-only PostgreSQL queries**, with a Streamlit UI.
 `Python` `LangGraph` `PostgreSQL` `Streamlit` `LLM`
 
