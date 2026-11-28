@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Ashis Sardar 👋
 
-<!--
-**AshisSardar/AshisSardar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer in the making · Database Engineer @ TCS**
 
-Here are some ideas to get you started:
+I build LLM applications that sit on top of real data: agents that query databases safely, and RAG systems that cite their sources. I spent two years writing the data-layer logic behind production systems, and now I put that rigor into AI engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Building **agentic and RAG systems** with LangGraph, LangChain and the Claude, GPT and Gemini APIs
+- 🗄️ At TCS I co-developed the backend data-flow architecture of a centralized Worklist Management System (Angular · Java · PostgreSQL · Kafka), where the business logic lived in the database layer
+- 🎯 Goal: Forward Deployed / AI Engineer, shipping AI that works on messy, real-world enterprise data
+- 🎓 B.Tech CSE, CGPA 9.27
+
+---
+
+## 🚀 Featured Projects
+
+### [Text-to-SQL Analytics Agent](https://github.com/AshisSardar/text-to-sql-agent)
+A LangGraph agent that turns plain-English business questions into **safe, read-only PostgreSQL queries**, with a Streamlit UI.
+`Python` `LangGraph` `PostgreSQL` `Streamlit` `LLM`
+
+### [RAG Document Q&A Assistant](https://github.com/AshisSardar/RAG-Doc-QA-Assistant)
+Retrieval-augmented Q&A over your documents with **verified source citations**, an **evaluation harness**, and a FastAPI backend.
+`LangChain` `Chroma / pgvector` `fastembed` `Groq / Claude` `FastAPI`
+
+### [GST Analysis](https://github.com/AshisSardar/GST_Analysis)
+Hackathon team project: data analysis on GST data.
+`Python` `Data Analysis`
+
+---
+
+## 🛠️ Tech Stack
+
+**AI / LLM:** LangChain · LangGraph · RAG · Embeddings · Vector DBs (Chroma, pgvector) · Claude / OpenAI / Gemini / Groq APIs · LLM evaluation  
+**Backend:** Python · FastAPI · Java  
+**Data:** PostgreSQL · SQL / PL/pgSQL (functions, procedures) · Kafka  
+**Tools:** Git · Streamlit · Claude Code
