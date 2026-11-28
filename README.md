@@ -14,6 +14,10 @@ I build LLM applications that sit on top of real data: agents that query databas
 
 ## 🚀 Featured Projects
 
+### [Workflow Triage Agent](https://github.com/AshisSardar/workflow-triage-agent)
+A LangGraph triage agent with **human-in-the-loop approval**, a **PostgreSQL audit trail**, a Streamlit reviewer UI and a **held-out evaluation**.
+`Python` `LangGraph` `Human-in-the-loop` `PostgreSQL` `Streamlit` `Evaluation`
+
 ### [Text-to-SQL Analytics Agent](https://github.com/AshisSardar/text-to-sql-agent)
 A LangGraph agent that turns plain-English business questions into **safe, read-only PostgreSQL queries**, with a Streamlit UI.
 `Python` `LangGraph` `PostgreSQL` `Streamlit` `LLM`
@@ -30,7 +34,7 @@ Hackathon team project: data analysis on GST data.
 
 ## 🛠️ Tech Stack
 
-**AI / LLM:** LangChain · LangGraph · RAG · Embeddings · Vector DBs (Chroma, pgvector) · Claude / OpenAI / Gemini / Groq APIs · LLM evaluation  
+**AI / LLM:** LangChain · LangGraph · RAG · Human-in-the-loop agents · Embeddings · Vector DBs (Chroma, pgvector) · Claude / OpenAI / Gemini / Groq APIs · LLM evaluation  
 **Backend:** Python · FastAPI · Java  
 **Data:** PostgreSQL · SQL / PL/pgSQL (functions, procedures) · Kafka  
 **Tools:** Git · Streamlit · Claude Code
