@@ -6,6 +6,7 @@ I build LLM applications that sit on top of real data: agents that query databas
 
 - 🔭 Building **agentic and RAG systems** with LangGraph, LangChain and the Claude, GPT and Gemini APIs
 - 🗄️ At TCS I co-developed the backend data-flow architecture of a centralized Worklist Management System (Angular · Java · PostgreSQL · Kafka), where the business logic lived in the database layer
+- 🧩 Solved **500+ problems on [LeetCode](https://leetcode.com/u/Ashis_Sardar/)**: strong DSA and problem-solving fundamentals
 - 🎯 Goal: Forward Deployed / AI Engineer, shipping AI that works on messy, real-world enterprise data
 - 🎓 B.Tech CSE, CGPA 9.27
 
@@ -38,4 +39,4 @@ Hackathon team project: data analysis on GST data.
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashis--sardar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashis-sardar/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashis--sardar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashis-sardar/) [![LeetCode](https://img.shields.io/badge/LeetCode-500%2B%20solved-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/Ashis_Sardar/)
